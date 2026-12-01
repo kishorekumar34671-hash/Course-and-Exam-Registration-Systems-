@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225240073
+# Name:KISHORE KUMAR B
+# Date:01-12-2026
 
 
 # AIM:
@@ -61,6 +61,9 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+
+<img width="1494" height="1128" alt="image" src="https://github.com/user-attachments/assets/73a46779-519d-49c6-bb1e-b0a91723efed" />
+
 
 
 
