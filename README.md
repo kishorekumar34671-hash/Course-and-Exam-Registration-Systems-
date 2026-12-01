@@ -125,6 +125,7 @@ a new system or to document an existing process. Sequence diagrams are sometimes
 <img width="1244" height="963" alt="image" src="https://github.com/user-attachments/assets/8309c5c5-5589-43f5-9009-3c12bf4c2d9b" />
 
 
+
 # BENEFITS OF SEQUENCE DIAGRAM
 
 Sequence diagrams can be useful references for businesses and other organizations. Try drawing a sequence diagram to:
